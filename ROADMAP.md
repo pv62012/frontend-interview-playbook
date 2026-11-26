@@ -29,6 +29,12 @@ For each topic, cover:
 - Senior-level interview questions and follow-ups
 - Resume-based examples where applicable
 
+### Design System, Component Architecture, and Storybook
+
+Complete theory in this order: Design System, Component Architecture, then Storybook. Teach one concept at a time using production examples and architecture diagrams. Cover internal implementation, alternatives, and architectural trade-offs. Save interview questions and scoring for assessment sessions.
+
+After theory, complete practical implementation, then conduct interview assessments and mock interviews. Use the [Design System tracker](03-Design-System/PROGRESS.md) and [Storybook tracker](04-Storybook/PROGRESS.md) to resume each module.
+
 ## Phase 2: Practical Implementation
 
 Start only after Phase 1 theory preparation is completed.

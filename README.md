@@ -35,7 +35,7 @@ After theory preparation:
 
 ## Learning Method
 
-Every topic follows a senior-engineer interview approach:
+The general interview preparation format covers:
 
 1. Internal Working
 2. Why It Exists
@@ -47,6 +47,8 @@ Every topic follows a senior-engineer interview approach:
 8. Revision Notes
 
 **One interview question at a time.**
+
+Design System, Component Architecture, and Storybook follow a [theory-first sequence](ROADMAP.md#design-system-component-architecture-and-storybook) that places interview assessments after practical implementation.
 
 ## Repository Navigation
 
@@ -72,10 +74,10 @@ Every topic follows a senior-engineer interview approach:
 
 To resume in a new conversation, provide this repository and ask:
 
-"Continue my Senior Frontend interview preparation. Read `ROADMAP.md` and `INTERVIEW_PROGRESS.md`, then resume from the next pending topic. Ask one question at a time."
+"Continue my Senior Frontend interview preparation for the module I specify. Read `ROADMAP.md`, `INTERVIEW_PROGRESS.md`, and the module tracker if available. Resume from that module's handover and follow its learning method."
 
 ## Progress Tracking
 
-Progress is maintained in `INTERVIEW_PROGRESS.md` and committed to GitHub after each study session.
+The [central tracker](INTERVIEW_PROGRESS.md) summarizes progress and links to module-level trackers where available.
 
 The repository is the source of truth for completed topics, revision needs, weak areas, and next steps.

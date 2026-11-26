@@ -4,6 +4,12 @@ All notable updates to the Frontend Interview Playbook are recorded here.
 
 ## [Unreleased]
 
+### Added — 2026-11-27
+
+- Recorded completion of five Design System Phase A topics and added consolidated theory notes.
+- Added independent Design System and Storybook trackers. The Design System handover resumes at Lesson 5 on Atomic Design. Storybook theory is pending.
+- Documented the theory, implementation, and assessment sequence for Design System, Component Architecture, and Storybook.
+
 ### Added — 2026-11-17
 
 - Created the Frontend Interview Playbook repository.
